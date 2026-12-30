@@ -23,9 +23,9 @@ const REFRESH_INTERVAL_MS = 5 * 60 * 1000;
 const fallbackApps: Record<string, RegistryApp> = {
   safebite: {
     enabled: true,
-    iosStatus: "pending_review",
+    iosStatus: "live",
     androidStatus: "live",
-    iosUrl: null,
+    iosUrl: "https://apps.apple.com/app/safebite/id6759540131",
     androidUrl: "https://play.google.com/store/apps/details?id=com.FatCatGameStudio.SafeBite",
     webUrl: "https://safe-bite-landing.vercel.app/es",
   },
